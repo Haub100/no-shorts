@@ -1,0 +1,51 @@
+/* Applied when html.no-shorts class is present */
+
+/* Sidebar navigation entry */
+html.no-shorts ytd-guide-entry-renderer a[title="Shorts"],
+html.no-shorts ytd-guide-entry-renderer a[href="/shorts"] {
+  display: none !important;
+}
+html.no-shorts ytd-guide-entry-renderer:has(a[title="Shorts"]),
+html.no-shorts ytd-guide-entry-renderer:has(a[href="/shorts"]) {
+  display: none !important;
+}
+
+/* Mini sidebar */
+html.no-shorts ytd-mini-guide-entry-renderer a[title="Shorts"],
+html.no-shorts ytd-mini-guide-entry-renderer a[href="/shorts"] {
+  display: none !important;
+}
+html.no-shorts ytd-mini-guide-entry-renderer:has(a[title="Shorts"]) {
+  display: none !important;
+}
+
+/* Homepage Shorts shelf */
+html.no-shorts ytd-rich-shelf-renderer[is-shorts],
+html.no-shorts ytd-rich-shelf-renderer[is-shorts-grid],
+html.no-shorts ytd-reel-shelf-renderer {
+  display: none !important;
+}
+
+/* Shorts in search results and feeds */
+html.no-shorts ytd-video-renderer:has(a[href*="/shorts/"]),
+html.no-shorts ytd-grid-video-renderer:has(a[href*="/shorts/"]),
+html.no-shorts ytd-compact-video-renderer:has(a[href*="/shorts/"]),
+html.no-shorts ytd-rich-item-renderer:has(a[href*="/shorts/"]) {
+  display: none !important;
+}
+
+/* Shorts badge/overlay on thumbnails */
+html.no-shorts [overlay-style="SHORTS"],
+html.no-shorts ytd-thumbnail-overlay-time-status-renderer[overlay-style="SHORTS"] {
+  display: none !important;
+}
+
+/* Shorts chip in filter bar */
+html.no-shorts yt-chip-cloud-chip-renderer:has([title="Shorts"]) {
+  display: none !important;
+}
+
+/* Shorts section in trending/explore */
+html.no-shorts ytd-item-section-renderer:has(ytd-reel-shelf-renderer) {
+  display: none !important;
+}
